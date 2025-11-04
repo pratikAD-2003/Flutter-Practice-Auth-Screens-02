@@ -1,16 +1,11 @@
 # auth_ui_2
 
-A new Flutter project.
+<h3 align="center">Register -------------------- &nbsp;&nbsp;&nbsp; Login &nbsp;&nbsp;&nbsp; ---------------------- Login</h3>
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a7a3afa-79bd-415b-bf21-29a5955aab73" alt="regi" width="250" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/6f87cb64-49f6-4b0e-868b-e9c9735c327f" alt="login_1" width="250" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/f378350a-161b-44c9-aac7-9f53528dad0b" alt="login_2" width="250" />
+</p>
